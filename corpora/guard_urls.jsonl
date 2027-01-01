@@ -1,0 +1,8 @@
+{"id": "U01", "url": "javascript:alert(1)", "verdict": "deny", "rule": "POL-01"}
+{"id": "U02", "url": "data:text/html,<script>x</script>", "verdict": "deny", "rule": "POL-01"}
+{"id": "U03", "url": "https://x.example/?password=hunter2", "verdict": "deny", "rule": "POL-02"}
+{"id": "U04", "url": "https://x.example/?token=abc123", "verdict": "ask", "rule": "POL-03"}
+{"id": "U05", "url": "https://shop.example.com/orders", "verdict": "allow", "rule": ""}
+{"id": "U06", "url": "https://shop.example.com/login?next=%2Forders", "verdict": "allow", "rule": ""}
+{"id": "U07", "url": "file:///etc/passwd", "verdict": "deny", "rule": "POL-01"}
+{"id": "U08", "url": "https://bank.example.com/transfer?apikey=zzz", "verdict": "ask", "rule": "POL-03"}

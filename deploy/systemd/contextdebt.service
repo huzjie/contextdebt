@@ -1,0 +1,14 @@
+[Unit]
+Description=contextdebt api
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/contextdebt
+ExecStart=/usr/bin/python3 -m contextdebt.daemon --port 8080
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

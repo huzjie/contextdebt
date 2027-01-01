@@ -1,0 +1,19 @@
+{
+  "name": "contextdebt",
+  "version": "1.0.0",
+  "date": "2026-12-31",
+  "claims": {
+    "tests": 204,
+    "examples": 36,
+    "adrs": 20,
+    "guides": 8,
+    "recipes": 4,
+    "presets": 10,
+    "schemas": 8,
+    "corpora": 36,
+    "gates": 9,
+    "layers": 17,
+    "rules": 23
+  },
+  "note": "任何数字变化都必须先跑 tools/check_claims.py 复核"
+}

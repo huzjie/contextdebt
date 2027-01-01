@@ -1,0 +1,36 @@
+{
+  "$id": "https://contextdebt.dev/schemas/verdict.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "allowed": {
+      "type": "boolean"
+    },
+    "detail": {
+      "type": "string"
+    },
+    "reasons": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "rule": {
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "allow",
+        "ask",
+        "deny",
+        "error"
+      ],
+      "type": "string"
+    }
+  },
+  "required": [
+    "verdict",
+    "allowed"
+  ],
+  "title": "Decision",
+  "type": "object"
+}

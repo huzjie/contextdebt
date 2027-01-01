@@ -1,0 +1,51 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: contextdebt
+  labels:
+    app: contextdebt
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: contextdebt
+  template:
+    metadata:
+      labels:
+        app: contextdebt
+    spec:
+      containers:
+        - name: api
+          image: ghcr.io/huzjie/contextdebt:1.0.0
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+            initialDelaySeconds: 5
+            periodSeconds: 20
+          resources:
+            limits:
+              cpu: "500m"
+              memory: "256Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: contextdebt
+  labels:
+    app: contextdebt
+spec:
+  selector:
+    app: contextdebt
+  ports:
+    - port: 80
+      targetPort: 8080
+      name: http

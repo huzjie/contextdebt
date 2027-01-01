@@ -1,0 +1,26 @@
+{
+  "allow_hosts": [
+    "shop.example.com"
+  ],
+  "allow_schemes": [
+    "https"
+  ],
+  "block_actions": [
+    "eval",
+    "download",
+    "upload"
+  ],
+  "block_on_poison": true,
+  "confirm": true,
+  "confirm_actions": [
+    "click",
+    "press",
+    "fill"
+  ],
+  "deny_hosts": [
+    "*.bank.example.com"
+  ],
+  "fail_closed": true,
+  "max_steps": 50,
+  "max_tokens": 8000
+}

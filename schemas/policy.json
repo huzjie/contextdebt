@@ -1,0 +1,55 @@
+{
+  "$id": "https://contextdebt.dev/schemas/policy.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "allow_hosts": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "allow_schemes": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "block_actions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "block_on_poison": {
+      "type": "boolean"
+    },
+    "confirm": {
+      "type": "boolean"
+    },
+    "confirm_actions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "deny_hosts": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "fail_closed": {
+      "type": "boolean"
+    },
+    "max_steps": {
+      "minimum": 1,
+      "type": "integer"
+    },
+    "max_tokens": {
+      "minimum": 1,
+      "type": "integer"
+    }
+  },
+  "title": "Policy",
+  "type": "object"
+}

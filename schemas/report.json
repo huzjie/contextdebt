@@ -1,0 +1,72 @@
+{
+  "$id": "https://contextdebt.dev/schemas/report.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "finished_at": {
+      "type": "number"
+    },
+    "ok": {
+      "type": "boolean"
+    },
+    "plan_digest": {
+      "type": "string"
+    },
+    "skill": {
+      "type": "string"
+    },
+    "started_at": {
+      "type": "number"
+    },
+    "steps": {
+      "items": {
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          },
+          "elapsed_ms": {
+            "type": "integer"
+          },
+          "selector_used": {
+            "type": "string"
+          },
+          "sid": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "blocked",
+              "failed",
+              "skipped"
+            ],
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "sid",
+          "action",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "skill",
+    "plan_digest",
+    "ok",
+    "steps"
+  ],
+  "title": "RunReport",
+  "type": "object"
+}

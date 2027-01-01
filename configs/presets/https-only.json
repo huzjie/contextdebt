@@ -1,0 +1,22 @@
+{
+  "allow_hosts": [
+    "*.example.com"
+  ],
+  "allow_schemes": [
+    "https"
+  ],
+  "block_actions": [
+    "eval"
+  ],
+  "block_on_poison": true,
+  "confirm": true,
+  "confirm_actions": [
+    "click"
+  ],
+  "deny_hosts": [
+    "*.bank.example.com"
+  ],
+  "fail_closed": true,
+  "max_steps": 150,
+  "max_tokens": 15000
+}

@@ -1,0 +1,128 @@
+{
+  "$id": "https://contextdebt.dev/schemas/skill.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "skills": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "steps": {
+      "items": {
+        "properties": {
+          "action": {
+            "enum": [
+              "goto",
+              "click",
+              "fill",
+              "press",
+              "select",
+              "check",
+              "uncheck",
+              "hover",
+              "scroll",
+              "waitFor",
+              "extract",
+              "assert",
+              "snapshot",
+              "restore",
+              "screenshot"
+            ],
+            "type": "string"
+          },
+          "assertion": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "destructive": {
+            "type": "boolean"
+          },
+          "expect": {
+            "type": "string"
+          },
+          "selectors": {
+            "items": {
+              "oneOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "css",
+                        "role",
+                        "label",
+                        "text",
+                        "testid",
+                        "nth"
+                      ],
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "priority": {
+                      "type": "integer"
+                    },
+                    "value": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "kind",
+                    "value"
+                  ],
+                  "type": "object"
+                }
+              ]
+            },
+            "type": "array"
+          },
+          "target": {
+            "type": "string"
+          },
+          "timeout_ms": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "name",
+    "version",
+    "steps"
+  ],
+  "title": "Skill",
+  "type": "object"
+}

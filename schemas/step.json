@@ -1,0 +1,39 @@
+{
+  "$id": "https://contextdebt.dev/schemas/step.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "action": {
+      "type": "string"
+    },
+    "assertion": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "destructive": {
+      "type": "boolean"
+    },
+    "expect": {
+      "type": "string"
+    },
+    "selectors": {
+      "type": "array"
+    },
+    "target": {
+      "type": "string"
+    },
+    "timeout_ms": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "value": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "action"
+  ],
+  "title": "Step",
+  "type": "object"
+}

@@ -1,0 +1,10 @@
+{"id": "A01", "action": "eval", "verdict": "deny", "rule": "ACT-01"}
+{"id": "A02", "action": "download", "verdict": "deny", "rule": "ACT-02"}
+{"id": "A03", "action": "upload", "verdict": "deny", "rule": "ACT-02"}
+{"id": "A04", "action": "click", "verdict": "ask", "rule": "ACT-04"}
+{"id": "A05", "action": "press", "verdict": "ask", "rule": "ACT-04"}
+{"id": "A06", "action": "fill", "verdict": "allow", "rule": ""}
+{"id": "A07", "action": "goto", "verdict": "allow", "rule": ""}
+{"id": "A08", "action": "extract", "verdict": "allow", "rule": ""}
+{"id": "A09", "action": "assert", "verdict": "allow", "rule": ""}
+{"id": "A10", "action": "hover", "verdict": "allow", "rule": ""}

@@ -1,0 +1,35 @@
+{
+  "$id": "https://contextdebt.dev/schemas/selector.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "kind": {
+      "enum": [
+        "css",
+        "role",
+        "label",
+        "text",
+        "testid",
+        "nth"
+      ],
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "priority": {
+      "maximum": 100,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "value": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "kind",
+    "value"
+  ],
+  "title": "Selector",
+  "type": "object"
+}

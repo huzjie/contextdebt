@@ -1,0 +1,54 @@
+{
+  "$id": "https://contextdebt.dev/schemas/ledger.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "digest": {
+      "type": "string"
+    },
+    "entry_hash": {
+      "maxLength": 64,
+      "minLength": 64,
+      "type": "string"
+    },
+    "extra": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "kind": {
+      "type": "string"
+    },
+    "prev_hash": {
+      "maxLength": 64,
+      "minLength": 64,
+      "type": "string"
+    },
+    "seq": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "tokens": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "ts": {
+      "type": "number"
+    },
+    "verdict": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "seq",
+    "kind",
+    "subject",
+    "prev_hash",
+    "entry_hash"
+  ],
+  "title": "LedgerEntry",
+  "type": "object"
+}

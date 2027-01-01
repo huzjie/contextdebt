@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextdebt"
+version = "1.0.0"
+description = "浏览器自动化技能编译器：SKILL.md -> 确定性计划 -> 守卫 -> 重放 -> 哈希链账本"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "contextdebt" }]
+keywords = ["browser", "automation", "ai-agent", "computer-use", "guard", "audit"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+contextdebt = "contextdebt.cli:main"
+
+[tool.setuptools]
+packages = ["contextdebt"]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: contextdebt
+description: 浏览器自动化技能编译器
+type: application
+version: 1.0.0
+appVersion: "1.0.0"

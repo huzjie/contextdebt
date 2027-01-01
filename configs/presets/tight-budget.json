@@ -1,0 +1,20 @@
+{
+  "allow_hosts": [
+    "*.shop.example.com"
+  ],
+  "allow_schemes": [
+    "https"
+  ],
+  "block_actions": [
+    "eval"
+  ],
+  "block_on_poison": true,
+  "confirm": true,
+  "confirm_actions": [
+    "click"
+  ],
+  "deny_hosts": [],
+  "fail_closed": true,
+  "max_steps": 8,
+  "max_tokens": 600
+}

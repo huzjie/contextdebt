@@ -1,0 +1,22 @@
+{
+  "allow_hosts": [
+    "*"
+  ],
+  "allow_schemes": [
+    "https"
+  ],
+  "block_actions": [
+    "eval"
+  ],
+  "block_on_poison": true,
+  "confirm": true,
+  "confirm_actions": [
+    "click",
+    "press",
+    "fill"
+  ],
+  "deny_hosts": [],
+  "fail_closed": true,
+  "max_steps": 300,
+  "max_tokens": 40000
+}

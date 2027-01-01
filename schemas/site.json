@@ -1,0 +1,69 @@
+{
+  "$id": "https://contextdebt.dev/schemas/site.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "pages": {
+      "additionalProperties": {
+        "properties": {
+          "nodes": {
+            "items": {
+              "properties": {
+                "attrs": {
+                  "type": "object"
+                },
+                "checked": {
+                  "type": "boolean"
+                },
+                "id": {
+                  "type": "string"
+                },
+                "role": {
+                  "type": "string"
+                },
+                "sel": {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "tag": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "to": {
+                  "type": "string"
+                },
+                "value": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "text": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    }
+  },
+  "required": [
+    "pages"
+  ],
+  "title": "Site",
+  "type": "object"
+}
